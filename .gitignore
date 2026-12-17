@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+build/
+
+# Third-party bootloader binaries
+limine-binary/
+*.tar.gz
+
+# Compiled object and image files
+*.o
+*.d
+*.bin
+*.img
+*.iso
